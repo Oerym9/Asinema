@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Asinema Program - Haftalık web geliştirme çalışma programı ve 5 günlük kodlama hedefleri.">
+<title>Program | Asinema</title>
+<link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+<header class="başlık">
+<div class="son navigasyon">
+<a href="index.html" class="logo">A<span>SINEMA</span></a>
+<nav class="linkler">
+<a href="index.html">Ana Sayfa</a>
+<a href="bilet-al.html">Bilet Al</a>
+<a href="hakkimda.html">Hakkımda</a>
+<a href="program.html" class="aktif" aria-current="page">Program</a>
+<a href="iletisim.html">İletişim</a>
+</nav>
+<div class="tema">
+<button id="temabtn" class="tema1">Tema Değiştir</button>
+</div>
+</div>
+</header>
+
+<main class="son program-sayfa">
+
+<section class="program-giris">
+<div>
+<p class="etiket">ASINEMA / PROGRAM</p>
+<h1>Haftalık Çalışma Programım</h1>
+<p class="program-altbaslik">Asinema projesini geliştirirken takip ettiğim haftalık plan ve 5 günlük kodlama hedefleri.</p>
+</div>
+<div class="program-sayaclar">
+<div class="program-sayac-kutu">
+<strong>3</strong>
+<span>Çalışma Günü</span>
+</div>
+<div class="program-sayac-kutu">
+<strong>17 Saat</strong>
+<span>Haftalık Süre</span>
+</div>
+</div>
+</section>
+
+
+<section class="program-duzen" id="program">
+<article class="panel program-kart">
+<p class="etiket">PLAN</p>
+<h2>Asinema geliştirme ve çalışma planı</h2>
+<div class="tablo program-tablo-kapsayici">
+<table class="program-tablo">
+<caption>Haftalık oturum tablosu</caption>
+<thead>
+<tr>
+<th>Gün</th>
+<th>Konu</th>
+<th>Süre</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><span class="gun-etiket">Pazartesi</span></td>
+<td>Doomsday</td>
+<td><span class="sure-rozet">6 saat</span></td>
+</tr>
+<tr>
+<td><span class="gun-etiket">Çarşamba</span></td>
+<td>Werwulf</td>
+<td><span class="sure-rozet">5 saat</span></td>
+</tr>
+<tr>
+<td><span class="gun-etiket">Cuma</span></td>
+<td>Mürekkep</td>
+<td><span class="sure-rozet">6 saat</span></td>
+</tr>
+</tbody>
+</table>
+</div>
+</article>
+
+<article class="panel program-kart hedef-panel">
+<p class="etiket">HEDEFLER</p>
+<h2>5 Günlük Kodlama Hedefi</h2>
+<p class="soluk" style="margin-bottom:14px;">Butona tıklayarak 5 günlük çalışma hedeflerini otomatik oluşturabilirsin.</p>
+<button id="planBtn" class="hkmd hedef-buton">5 günlük hedef oluştur</button>
+<ol id="hedefListesi" class="hedef-listesi"></ol>
+</article>
+</section>
+</main>
+
+<footer class="alt-bilgi">
+<div class="son">
+<p>© 2026 Asinema. Tüm hakları saklıdır.</p>
+</div>
+</footer>
+<script src="script.js"></script>
+<script src="program.js"></script>
+</body>
+</html>

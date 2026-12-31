@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Asinema İletişim - Film önerileri, görüşler ve sorularınız için mesaj gönderim formu.">
+<title>İletişim | Asinema</title>
+<link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+<header class="başlık">
+<div class="son navigasyon">
+<a href="index.html" class="logo">A<span>SINEMA</span></a>
+<nav class="linkler">
+<a href="index.html">Ana Sayfa</a>
+<a href="bilet-al.html">Bilet Al</a>
+<a href="hakkimda.html">Hakkımda</a>
+<a href="program.html">Program</a>
+<a href="iletisim.html" class="aktif" aria-current="page">İletişim</a>
+</nav>
+<div class="tema">
+<button id="temaBtn" class="tema1">Tema Değiştir</button>
+</div>
+</div>
+</header>
+
+<main class="son iletisim-sayfa">
+<section class="sayfa-baslik">
+<p class="etiket">ASINEMA / İLETİŞİM</p>
+<h1>İletişim</h1>
+</section>
+
+<section class="iletisim-duzen">
+<!-- Sol Bilgi Kartı -->
+<aside class="panel iletisim-bilgi-kart">
+<p class="etiket">BİLGİ</p>
+<h2>Bize Ulaşın</h2>
+<p class="soluk" style="margin-bottom:20px;">Film önerilerin, görüşlerin veya proje hakkındaki soruların için sağdaki formu kullanabilirsin.</p>
+
+<div class="iletisim-bilgi-liste">
+<div class="iletisim-bilgi-satir">
+<span class="iletisim-ikon" aria-hidden="true">📍</span>
+<div>
+<strong>Konum</strong>
+<p>İstanbul, Türkiye</p>
+</div>
+</div>
+<div class="iletisim-bilgi-satir">
+<span class="iletisim-ikon" aria-hidden="true">🎬</span>
+<div>
+<strong>Proje</strong>
+<p>Asinema Web Arayüzü</p>
+</div>
+</div>
+<div class="iletisim-bilgi-satir">
+<span class="iletisim-ikon" aria-hidden="true">⏱</span>
+<div>
+<strong>Durum</strong>
+<p>Form kontrolü anında çalışır</p>
+</div>
+</div>
+</div>
+</aside>
+
+
+<article class="panel iletisim-form-kart">
+<p class="etiket">MESAJ</p>
+<h2>Bir mesaj bırak</h2>
+<form id="iletisimForm" class="iletisim-form">
+<div class="form-ikili">
+<div class="form-alan">
+<label for="ad">Adınız</label>
+<input id="ad" name="ad" placeholder="Adınızı yazın" required="">
+</div>
+<div class="form-alan">
+<label for="eposta">E-posta</label>
+<input id="eposta" name="eposta" placeholder="ornek@eposta.com" required="" type="email">
+</div>
+</div>
+<div class="form-alan">
+<label for="mesaj">Mesajınız</label>
+<textarea id="mesaj" placeholder="Mesajınızı buraya yazın..." required="" rows="5"></textarea>
+</div>
+<button type="submit" class="hkmd gonder-buton">Mesajı kontrol et</button>
+</form>
+<p aria-live="polite" id="mesajSonuc" class="iletisim-sonuc"></p>
+</article>
+</section>
+</main>
+
+<footer class="alt-bilgi">
+<div class="son">
+<p>© 2026 Asinema. Tüm hakları saklıdır.</p>
+</div>
+</footer>
+<script src="script.js"></script>
+<script src="iletisim.js"></script>
+</body>
+</html>

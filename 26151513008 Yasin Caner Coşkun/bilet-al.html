@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Asinema Bilet Al - Film seçin, bilet fiyatını görün, koltuk seçin ve SİNEMA koduyla %15 indirim kazanın.">
+<title>Bilet Al | Asinema</title>
+<link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+<header class="başlık">
+<div class="son navigasyon">
+<a href="index.html" class="logo">A<span>SINEMA</span></a>
+<nav class="linkler">
+<a href="index.html">Ana Sayfa</a>
+<a href="bilet-al.html" class="aktif" aria-current="page">Bilet Al</a>
+<a href="hakkimda.html">Hakkımda</a>
+<a href="program.html">Program</a>
+<a href="iletisim.html">İletişim</a>
+</nav>
+<div class="tema">
+<button id="temaBtn" class="tema1">Tema Değiştir</button>
+</div>
+</div>
+</header>
+
+<main class="son">
+<section class="sayfa-baslik">
+<p class="etiket">ASINEMA / GİŞE</p>
+<h1>Bilet Al</h1>
+</section>
+
+<section class="panel bilet-panel">
+<p class="etiket">FİLM SEÇİMİ</p>
+<h2>Film seç, bilet fiyatını ve boş koltuk durumunu gör</h2>
+
+<div class="bilet-giris-satir">
+<div class="bilet-form-grup" style="margin:0;">
+<label for="filmSecim">Film Seçiniz:</label>
+<select id="filmSecim" class="bilet-secim" style="max-width:none;">
+<option value="avengers">Avengers: Doomsday</option>
+<option value="dune">Dune: Çöl Gezegeni Bölüm Üç</option>
+<option value="werwulf">Werwulf</option>
+<option value="nazik">Nazik Canavar</option>
+<option value="murekkep">Mürekkep</option>
+</select>
+</div>
+
+<div class="bilet-form-grup" style="margin:0;">
+<label for="kisiSayisi">Kişi Sayısı:</label>
+<input id="kisiSayisi" type="number" min="1" max="16" value="1" class="bilet-giris">
+</div>
+</div>
+
+<div class="bilet-form-grup">
+<label for="indirimKodu">İndirim Kodu:</label>
+<div class="indirim-grup" style="max-width:420px;">
+<input id="indirimKodu" type="text" placeholder="Örn: SİNEMA" class="bilet-giris">
+<button id="indirimBtn" type="button" class="indirim-buton">Uygula</button>
+</div>
+<p id="indirimMesaj" class="indirim-mesaj"></p>
+</div>
+
+<div class="bilet-detay-alan">
+<div class="bilet-bilgi-kart">
+<span class="bilet-etiket">Tek Bilet Fiyatı</span>
+<p id="biletFiyat" class="bilet-deger">240 TL</p>
+</div>
+<div class="bilet-bilgi-kart">
+<span class="bilet-etiket">Toplam Fiyat</span>
+<p id="toplamFiyat" class="bilet-deger">240 TL</p>
+</div>
+<div class="bilet-bilgi-kart">
+<span class="bilet-etiket">Koltuk Durumu</span>
+<p id="koltukDurum" class="koltuk-durum-rozet durum-bos">Boş koltuk var</p>
+</div>
+</div>
+
+<div class="koltuk-bolum">
+<p id="koltukSayac" class="koltuk-sayac-yazi">Seçilen koltuk: 0 / 1</p>
+<div class="sinema-perde">PERDE</div>
+<div id="koltukHaritasi" class="koltuk-duzen"></div>
+<div class="koltuk-aciklama">
+<span><i class="aciklama-kutu aciklama-bos"></i> Boş</span>
+<span><i class="aciklama-kutu aciklama-dolu"></i> Dolu</span>
+<span><i class="aciklama-kutu aciklama-secili"></i> Seçili</span>
+</div>
+</div>
+
+<button id="biletAlBtn" class="hkmd">Bileti Rezerve Et</button>
+<p id="biletSonuc" aria-live="polite"></p>
+</section>
+</main>
+
+<footer class="alt-bilgi">
+<div class="son">
+<p>© 2026 Asinema. Tüm hakları saklıdır.</p>
+</div>
+</footer>
+
+<script src="script.js"></script>
+<script src="bilet-al.js"></script>
+</body>
+</html>
